@@ -1,0 +1,41 @@
+body {
+    font-family: Arial, sans-serif;
+     margin: 0; 
+     padding: 0; }
+header { 
+    background: #003366; color: white; 
+    padding: 10px; 
+    text-align: center; }
+nav a { 
+    color: white;
+     margin: 0 10px; 
+     text-decoration: none; }
+.banner { 
+    background: url('download\ -\ Copy.jfif') center/cover;
+     padding: 20rem 5rem; 
+     color: white; 
+     text-align: center; }
+.grid { 
+    display: grid;
+     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); 
+     gap: 20px; padding: 20px; }
+.card {
+     background: #f4f4f4;
+      padding: 20px; 
+      border-radius: 8px; }
+.card img{height: 300px;
+
+}      
+form { 
+    display: flex; 
+    flex-direction: column;
+     max-width: 400px; 
+     margin: 20px auto; }
+form input, form textarea, form button {
+     margin: 5px 0; 
+     padding: 10px; }
+footer { 
+    background: #eee; 
+    text-align: center; 
+    padding: 10px;
+     margin-top: 20px; }
